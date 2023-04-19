@@ -1,7 +1,7 @@
 const mongoose = require('mongoose'); 
 
 // Declare the Schema of the Mongo model
-var categorySchema = new mongoose.Schema({
+var productCategorySchema = new mongoose.Schema({
     title: {
         type: String,
         required: true,
@@ -15,4 +15,4 @@ var categorySchema = new mongoose.Schema({
 );
 
 //Export the model
-module.exports = mongoose.model('Category', categorySchema);
+module.exports = mongoose.model('ProductCategory', productCategorySchema);
