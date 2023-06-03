@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import AddCategory from './AddCategory';
+import AddCategory from '../../Catalog/Colors/AddColor';
 import { Button, Drawer} from 'antd';
 import Search from 'antd/es/transfer/search';
 
