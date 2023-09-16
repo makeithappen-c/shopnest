@@ -7,7 +7,7 @@ export default function PrivateRoute({ children }) {
     const { pathname } = useLocation()
 
     if (authState === null) {
-        return <Navigate to="/signin" state={{ path: pathname }} />;
+        return <Navigate to="/" state={{ path: pathname }} />;
     }
 
     return children;
