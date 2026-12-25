@@ -187,4 +187,3 @@ Links to and integration with social media platforms to share products and revie
 - upload/delete-img/:id (DELETE)
 
 ShopNest is committed to providing an exceptional online shopping experience. We strive to deliver quality products, exceptional customer service, and a user-friendly platform to make your shopping journey delightful and convenient. Join us today and discover a world of endless shopping possibilities at your fingertips!
-
